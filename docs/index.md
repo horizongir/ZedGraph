@@ -1,3 +1,6 @@
+---
+_appTitle: ""
+---
 # ZedGraph
 
 *The charting library for .NET*
