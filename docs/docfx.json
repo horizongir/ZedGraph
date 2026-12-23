@@ -13,7 +13,6 @@
       ],
       "output": "../artifacts/docs/api/",
       "enumSortOrder": "declaringOrder",
-      "includeExplicitInterfaceImplementations": true,
       "properties": {
         "TargetFramework": "net47",
         "GetVersion": "false",
