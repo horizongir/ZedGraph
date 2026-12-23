@@ -1,0 +1,3 @@
+[data-bs-theme=light] #logo {
+  filter: invert(1);
+}
